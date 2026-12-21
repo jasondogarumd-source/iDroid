@@ -192,7 +192,7 @@ jobs:
             app/src/dev/idroid/panel/PhoneDisplay.java tests/android/PhoneDisplayTest.java \
             app/src/dev/idroid/panel/AudioCatchUp.java tests/android/AudioCatchUpTest.java \
             app/src/dev/idroid/panel/RealPath.java \
-            app/src/dev/idroid/panel/SileoBootstrap.java app/src/dev/idroid/panel/SileoDownload.java \
+            app/src/dev/idroid/panel/SileoBootstrap.java app/src/dev/idroid/panel/SileoDownload.java app/src/dev/idroid/panel/Pin.java tests/host/PinTest.java \
             tests/host/SileoBootstrapTest.java \
             app/src/dev/idroid/panel/PosterCache.java tests/android/PosterCacheTest.java \
             app/src/dev/idroid/panel/IconCache.java tests/android/IconCacheTest.java \
@@ -255,7 +255,7 @@ jobs:
                      CameraSelectionTest CameraLensGeometryTest \
                      PenStateTest \
                      BootStatsTest GpuCacheKeyTest LocalSocketInputTest BootWaitTest CameraYuvTest ExitSummaryTest HapticDetectorTest RichTapWorkerTest NetworkReportTest \
-                     UpdateSiteTest UpdateFeedTest NetworkSummaryTest ThermalSnapshotTest MacKeyMapCharTest PhantomGuideTest LockScreenTest CellularMappingTest; do
+                     UpdateSiteTest UpdateFeedTest NetworkSummaryTest ThermalSnapshotTest MacKeyMapCharTest PhantomGuideTest LockScreenTest CellularMappingTest PinTest; do
             java -cp build/host/java-classes "dev.idroid.panel.$cls"
           done
           ANDROID_JAR="$(ls "$ANDROID_HOME"/platforms/android-*/android.jar | sort -V | tail -1)"

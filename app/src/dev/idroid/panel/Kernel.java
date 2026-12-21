@@ -356,6 +356,7 @@ final class Kernel {
         }
         try {
             LogShare.beforeBoot(home);
+            Pin.wrap(cmd);  // S20: keep ikernel and its guests off the M5 cores (#1961)
             process = new ProcessBuilder(cmd)
                     .directory(home)
                     .redirectErrorStream(true)
